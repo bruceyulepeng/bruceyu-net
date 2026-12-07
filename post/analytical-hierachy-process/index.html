@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analytic Hierachy Process — Bruce Yu</title>
+<meta name="description" content="Analytic hierarchy process, also known as AHP, helps people make decision based on multiple criteria, by the 3 sections– goal, criteria, and alternatives in a hierarchy structure. AHP quantifies the…">
+<link rel="canonical" href="https://bruceyu.net/post/analytical-hierachy-process">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Analytic Hierachy Process">
+<meta property="og:description" content="Analytic hierarchy process, also known as AHP, helps people make decision based on multiple criteria, by the 3 sections– goal, criteria, and alternatives in a hierarchy structure. AHP quantifies the…">
+<meta property="og:url" content="https://bruceyu.net/post/analytical-hierachy-process">
+<meta property="og:image" content="https://static.wixstatic.com/media/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png/v1/fit/w_1200,h_1200,q_85/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Anthrolearner" href="/rss.xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Analytic Hierachy Process", "datePublished": "2021-12-06T06:16:11.463000+00:00", "author": {"@type": "Person", "name": "Bruce Yu Lepeng"}, "image": "https://static.wixstatic.com/media/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png/v1/fit/w_1200,h_1200,q_85/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png", "url": "https://bruceyu.net/post/analytical-hierachy-process"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-name">Bruce Yu</span><span class="brand-sub">Anthrolearner</span></a>
+    <nav class="nav"><a href="/blog">Writing</a><a href="/projects">Projects</a><a href="/books">Books</a><a href="/about">About</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="post">
+  <header class="wrap-narrow post-head">
+    <p class="meta"><a href="/blog#stem">STEM</a></p>
+    <h1>Analytic Hierachy Process</h1>
+    <p class="meta">December 6, 2021 · 2 min read</p>
+  </header>
+  <div class="wrap-mid"><figure class="post-hero"><img src="https://static.wixstatic.com/media/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png/v1/fit/w_2000,h_2000,q_85/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png" alt=""></figure></div>
+  <div class="wrap-narrow prose"><p>Analytic hierarchy process, also known as AHP, helps people make decision based on multiple criteria, by the 3 sections– goal, criteria, and alternatives in a hierarchy structure. AHP quantifies the criteria and alternative options in a decision-making process and relates these elements to the goal. It works based mainly on linear algebra and calculation of judgement matrix.</p>
+<p>In AHP, stakeholders first compare the importance of criteria, two at once, through pair-wise comparisons, to determine the weight of the criteria. Then numerical priorities are calculated for each of the alternative options. The final decision is made by calculating the total score of each option and rank them to find out the best choice.</p>
+<p>The figure given below shows the basic steps in AHP.</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png/v1/fit/w_1600,h_1600,q_85/13345b_82c04b09ba814778b224f3701a10cec6~mv2.png" /></figure>
+<p><strong>STEP 1: Establish Hierarchy</strong></p>
+<p>Level 1 Overall objective: Solar energy storage system</p>
+<p>Level 2 Criteria:  Cost, weight, volume, round-trip efficiency, battery life, and safety rating</p>
+<p>Level 3 Options: Combinations of batteries</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_c1d524bca78d4ea3b9b15f041f502094~mv2.png/v1/fit/w_1600,h_1600,q_85/13345b_c1d524bca78d4ea3b9b15f041f502094~mv2.png" /><figcaption>An expample of Three levels in AHP</figcaption></figure>
+<p><strong>STEP 2: Establish judgement matrix</strong></p>
+<p>Constructing this judgement matrix involves:</p>
+<p>1)     Pair-wise comparisons of the relative importance of factors, instead of comparing all the factors at once. This method first was firstly introduced by T.L. Saaty.</p>
+<p>2)     Defining a scale of 1-9 with each scale clearly indicating a level of relative importance between the 2 factors. This increases the overall accuracy of the model.</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_5f408ee079574d79a95e89e29b6655db~mv2.png/v1/fit/w_1600,h_1600,q_85/13345b_5f408ee079574d79a95e89e29b6655db~mv2.png" /></figure>
+<p><strong>STEP 3: Single hierarchy arrangement and consistency check</strong></p>
+<p>An incompatible matrix means it has an incomplete consistency, which makes its credibility unacceptable for further arrangement. Hence, we need to run a consistency check.</p>
+<p>It is hold commonly that if the consistency ratio, CR &lt; 0.1, the judgement matrix is within an acceptable inconsistency range. After running the test, we got the value of CR, which is 0.0593, is considered within the acceptable range. This means the matrix passed the consistency test.</p></div>
+  <nav class="wrap-narrow post-nav"><a class="pn pn-prev" href="/post/interview-with-the-national-champion"><span class="meta">Older</span>Interview with the national champion</a><a class="pn pn-next" href="/post/analysis-of-speeches-using-machine-learning"><span class="meta">Newer</span>Analysis of Speeches Using Machine Learning</a></nav>
+</article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-name">Bruce Yu Lepeng</p>
+      <p class="muted">Anthropology, social science &amp; technology</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="mailto:bruceyubj@outlook.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/bruce-yu-lepeng" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/bruceyu_real/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/channel/UCP9OGqJDZYS4cL2ldH1P1Pw" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="/rss.xml">RSS</a></li>
+    </ul>
+  </div>
+  <div class="wrap"><p class="muted small">© 2026 Bruce Yu Lepeng</p></div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

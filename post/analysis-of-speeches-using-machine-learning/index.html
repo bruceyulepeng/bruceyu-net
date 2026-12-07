@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis of Speeches Using Machine Learning — Bruce Yu</title>
+<meta name="description" content="Recently, I discovered a very useful tool when I am learning computational anthropology. It is called Natural Language Processing, or NLP, using a machine learning software named Watson, created by…">
+<link rel="canonical" href="https://bruceyu.net/post/analysis-of-speeches-using-machine-learning">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Analysis of Speeches Using Machine Learning">
+<meta property="og:description" content="Recently, I discovered a very useful tool when I am learning computational anthropology. It is called Natural Language Processing, or NLP, using a machine learning software named Watson, created by…">
+<meta property="og:url" content="https://bruceyu.net/post/analysis-of-speeches-using-machine-learning">
+<meta property="og:image" content="https://static.wixstatic.com/media/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png/v1/fit/w_1200,h_1200,q_85/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Anthrolearner" href="/rss.xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Analysis of Speeches Using Machine Learning", "datePublished": "2021-12-07T02:01:38.872000+00:00", "author": {"@type": "Person", "name": "Bruce Yu Lepeng"}, "image": "https://static.wixstatic.com/media/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png/v1/fit/w_1200,h_1200,q_85/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png", "url": "https://bruceyu.net/post/analysis-of-speeches-using-machine-learning"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-name">Bruce Yu</span><span class="brand-sub">Anthrolearner</span></a>
+    <nav class="nav"><a href="/blog">Writing</a><a href="/projects">Projects</a><a href="/books">Books</a><a href="/about">About</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="post">
+  <header class="wrap-narrow post-head">
+    <p class="meta"><a href="/blog#humanities">Humanities</a></p>
+    <h1>Analysis of Speeches Using Machine Learning</h1>
+    <p class="meta">December 7, 2021 · 2 min read</p>
+  </header>
+  <div class="wrap-mid"><figure class="post-hero"><img src="https://static.wixstatic.com/media/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png/v1/fit/w_2000,h_2000,q_85/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png" alt=""></figure></div>
+  <div class="wrap-narrow prose"><p>Recently, I discovered a very useful tool when I am learning computational anthropology. It is called Natural Language Processing, or NLP, using a machine learning software named Watson, created by IBM. What it does is that it can identify the emotions and relevance of the words in a given paragraph. Hence, I used it to analyse and compare Martin Luther King's and Donald Trump's speeches.</p>
+<p>Donald Trump said, "There’s no greater crisis facing our nation today than the catastrophe on our Southernborder. You’ve been watching it and a lot of the fake news. And you got a lot of them back …"</p>
+<p>I think IBM Watson NLU is a really powerful tool to analyse these speeches. It had very similar understandings, relevant concepts and ratings as I did when I finished reading these 2 speeches, but it provides a clearer and much more logical analysis about these 2 speeches. Such as relevance of many specific concepts.</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png/v1/fit/w_1600,h_1600,q_85/13345b_8fa042e33fff4dd981a96f0a96b83503~mv2.png" /></figure>
+<p>For Trump's speech, it has got similar sentiments scores as I did when I finished the reading (51% sadness, 17% joy, 48% anger, and 11% fear). However, the ML model does have limitations on the accuracy of interpretation of human emotions. President Trump did criticize about the White House, but it is clear he want it to be a better place, and this is a positive emotion. IBM Watson has trouble finding that emotion because it only sees through the literal meanings of the speeches or the paragraphs.</p>
+<p>What's more, in my opinion, IBM Watson has trouble finding the relationship among different concepts when it is evaluating emotions. For instance, Donald Trump dislikes the idea of president Joe, but Watson analyses it as he dislikes the concept president, and feels neutral about the word "Joe". This is clearly a misinterpretation of Trump's feelings. They should be linked together, as "president Joe".</p>
+<p>For Martin Luther King's speech, IBM Watson did a good job finding the relevance of different concepts.</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_9bd8afad8d5d49cdabe8d3f44def52cc~mv2.jpg/v1/fit/w_1600,h_1600,q_85/13345b_9bd8afad8d5d49cdabe8d3f44def52cc~mv2.jpg" /></figure>
+<p>However, I do realize some difference in the understanding of emotions of certain concepts between Watson and myself. The phrase "bright day of justice" should be positive and filled with hope, but Watson gave a negative rating on this concept. What's more.</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_51b6c280af53440d9d0e4ddd5249ff37~mv2.jpg/v1/fit/w_1600,h_1600,q_85/13345b_51b6c280af53440d9d0e4ddd5249ff37~mv2.jpg" /></figure>
+<p>There should be less percentage of joy (Watson gave a 65% joy rating) in his speech. In my opinion, he was more upset and angry instead of being happy to present such inequality in front of the nation.</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_ff4e1a36c7b84e2fbe16a02e99f27778~mv2.jpg/v1/fit/w_1600,h_1600,q_85/13345b_ff4e1a36c7b84e2fbe16a02e99f27778~mv2.jpg" /></figure>
+<p>I actually tried to use Subdown web and IBM Watson NLP trying to analyse some of the YouTube news channels and BBC news. I actually had some interesting findings. If you are reading my analysis, you can also try to analyse the political biases YouTubers have using this powerful tool.</p></div>
+  <nav class="wrap-narrow post-nav"><a class="pn pn-prev" href="/post/analytical-hierachy-process"><span class="meta">Older</span>Analytic Hierachy Process</a><a class="pn pn-next" href="/post/the-relevance-of-anthropology-and-social-science"><span class="meta">Newer</span>The Relevance of Anthropology and Social Science</a></nav>
+</article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-name">Bruce Yu Lepeng</p>
+      <p class="muted">Anthropology, social science &amp; technology</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="mailto:bruceyubj@outlook.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/bruce-yu-lepeng" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/bruceyu_real/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/channel/UCP9OGqJDZYS4cL2ldH1P1Pw" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="/rss.xml">RSS</a></li>
+    </ul>
+  </div>
+  <div class="wrap"><p class="muted small">© 2026 Bruce Yu Lepeng</p></div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

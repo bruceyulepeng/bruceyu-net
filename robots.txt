@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bruceyu.net/sitemap.xml

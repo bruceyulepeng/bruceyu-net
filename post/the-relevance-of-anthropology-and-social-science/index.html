@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Relevance of Anthropology and Social Science — Bruce Yu</title>
+<meta name="description" content="When people are studying Anthropology, they often wonder how close anthropology and social science are related. Today, I am going to investigate on this topic by analyzing the relationship between…">
+<link rel="canonical" href="https://bruceyu.net/post/the-relevance-of-anthropology-and-social-science">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Relevance of Anthropology and Social Science">
+<meta property="og:description" content="When people are studying Anthropology, they often wonder how close anthropology and social science are related. Today, I am going to investigate on this topic by analyzing the relationship between…">
+<meta property="og:url" content="https://bruceyu.net/post/the-relevance-of-anthropology-and-social-science">
+<meta property="og:image" content="https://static.wixstatic.com/media/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg/v1/fit/w_1200,h_1200,q_85/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Anthrolearner" href="/rss.xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The Relevance of Anthropology and Social Science", "datePublished": "2021-12-07T02:40:43.882000+00:00", "author": {"@type": "Person", "name": "Bruce Yu Lepeng"}, "image": "https://static.wixstatic.com/media/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg/v1/fit/w_1200,h_1200,q_85/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg", "url": "https://bruceyu.net/post/the-relevance-of-anthropology-and-social-science"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-name">Bruce Yu</span><span class="brand-sub">Anthrolearner</span></a>
+    <nav class="nav"><a href="/blog">Writing</a><a href="/projects">Projects</a><a href="/books">Books</a><a href="/about">About</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article class="post">
+  <header class="wrap-narrow post-head">
+    <p class="meta"><a href="/blog#humanities">Humanities</a></p>
+    <h1>The Relevance of Anthropology and Social Science</h1>
+    <p class="meta">December 7, 2021 · 2 min read</p>
+  </header>
+  <div class="wrap-mid"><figure class="post-hero"><img src="https://static.wixstatic.com/media/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg/v1/fit/w_2000,h_2000,q_85/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg" alt=""></figure></div>
+  <div class="wrap-narrow prose"><p>When people are studying Anthropology, they often wonder how close anthropology and social science are related. Today, I am going to investigate on this topic by analyzing the relationship between them by using YouTube video frequency distributions.</p>
+<p>First of all, I found 2 representative channels on YouTube, each represent one subject. For anthropology, I chose the official channel of American Anthropological Association (AAA). As for social science, I chose the most subscribed social science channel, Social Science of University of Amsterdam. The following are the 2 channels:</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg/v1/fit/w_1600,h_1600,q_85/13345b_051fcc7260f64db8bcdde4fcc56af609~mv2.jpg" /></figure>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_951adf5fcdb746c88dbc981712197019~mv2.jpg/v1/fit/w_1600,h_1600,q_85/13345b_951adf5fcdb746c88dbc981712197019~mv2.jpg" /></figure>
+<p>Secondly, I used web scraper to scrape down the links of the videos that appeared in the channels and the recommended videos for each video.</p>
+<video src="https://video.wixstatic.com/video/13345b_c1e34b03a1a34091ae124b364a6bd992/1080p/mp4/file.mp4" controls preload="metadata" playsinline></video>
+
+<p>Then, using Gephi to carry out the social network analysis. By analyzing this graph, it clearly shows that there is a strong connection between the Anthropology videos and Social science videos on YouTube. This matches the acknowledged fact that these two are related subjects, and YouTube finds out about this by content-based and collaborative filtering/recommendation system.</p>
+<figure><img loading="lazy" alt="" src="https://static.wixstatic.com/media/13345b_a75bb76e29174692a1ccd7392df7b41c~mv2.png/v1/fit/w_1600,h_1600,q_85/13345b_a75bb76e29174692a1ccd7392df7b41c~mv2.png" /></figure>
+<p>The average degree is 1.45 per node. In-degree has a range of 2, and out-degree has a range of 318. Their difference is 316. The average degree indicates the total relevance of each factor to the others. The in-degree measures the number of connections that point into the vertexes, and out-degree measures the number of connections that point outward to the other vertexes.</p>
+<p>There are 3 categories, video links related only to anthropology scraped from the channel of American Anthropological Association, video links related only to social science scraped from the channel of Social science of Uni Amsterdam, and videos related to both of them.</p>
+<p>By calculating, there are 172 nodes out of 318 nodes that are connected to both nodes, AAA and Social Science of Uni Amsterdam. The percentage relevance is therefore very clear: 172/318 = 54%</p>
+<p>Generally speaking, the relevance of these 2 subjects are relatively high, comparing to other analysis stats such as the left-wing and right-wing political party relevance with only around 13%, 54% is much higher.</p></div>
+  <nav class="wrap-narrow post-nav"><a class="pn pn-prev" href="/post/analysis-of-speeches-using-machine-learning"><span class="meta">Older</span>Analysis of Speeches Using Machine Learning</a><a class="pn pn-next" href="/post/quit-social-media-for-a-week"><span class="meta">Newer</span>Quitting Social Media For A Week</a></nav>
+</article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-name">Bruce Yu Lepeng</p>
+      <p class="muted">Anthropology, social science &amp; technology</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="mailto:bruceyubj@outlook.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/bruce-yu-lepeng" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/bruceyu_real/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/channel/UCP9OGqJDZYS4cL2ldH1P1Pw" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="/rss.xml">RSS</a></li>
+    </ul>
+  </div>
+  <div class="wrap"><p class="muted small">© 2026 Bruce Yu Lepeng</p></div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>
