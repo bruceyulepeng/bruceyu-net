@@ -1,4 +1,4 @@
-/* bruceyu.net — Anthrolearner
+/* bruceyu.net
    VOICE: a thoughtful student's field notebook, calm and editorial
    IDEA: a contact sheet of field photos plus a clean reading column
    PICTURE: strip of real photos from the posts on the home page
@@ -128,7 +128,7 @@ a:hover { color: var(--accent); }
 
 /* rows */
 .rows { list-style: none; margin: 0; padding: 0; }
-.row a { display: grid; grid-template-columns: 80px 1fr auto; gap: 24px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--rule); text-decoration: none; }
+.row a { display: grid; grid-template-columns: 80px 1fr; gap: 24px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--rule); text-decoration: none; }
 .row a:hover .row-title { color: var(--accent); }
 .row-date { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .row-title { font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -.01em; }
@@ -193,6 +193,7 @@ a:hover { color: var(--accent); }
 .about-head { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; padding-top: 80px; padding-bottom: 56px; align-items: end; }
 .about-intro .lede { max-width: 44ch; }
 .about-intro p { font-family: var(--serif); }
+.about-intro .eyebrow, .about-links .btn { font-family: var(--sans); }
 .about-links { display: flex; gap: 12px; margin-top: 28px; }
 .about-photo { margin: 0; }
 .about-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
@@ -252,7 +253,8 @@ a:hover { color: var(--accent); }
   .year { grid-template-columns: 1fr; gap: 0; }
 }
 @media (max-width: 640px) {
-  .wrap, .wrap-mid, .wrap-narrow { padding: 0 20px; }
+  .wrap, .wrap-mid, .wrap-narrow { padding-left: 20px; padding-right: 20px; }
+  .page-head, .post-head, .about-head { padding-top: 44px; }
   .header-inner { height: auto; padding-top: 14px; padding-bottom: 12px; flex-direction: column; align-items: flex-start; gap: 6px; }
   .nav { gap: 20px; }
   .brand-sub { display: none; }
